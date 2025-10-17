@@ -1,0 +1,11 @@
+version: '1.0.0'
+services:
+  app:
+   image: product-services:v1.0.0
+   build: .
+   ports:
+   - "4001:${PORT}"
+   volumes:
+   - .:/app
+   - /app/node/node_modules
+   command: npm start
